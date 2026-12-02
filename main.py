@@ -25,8 +25,14 @@ while True:
                 print(produto)
 
     elif opcao == "3":
-        print ("Remover produto")
+        produto = input ("nome do produto: ")
 
+        if produto in produtos:
+            produtos.remove(produto)
+            print("produto removido com sucesso")
+        else:
+         print ("produto não encontrado")
+        
     elif opcao == "4":
         print ("Encerrando sistema...")
         break
