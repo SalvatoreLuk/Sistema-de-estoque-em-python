@@ -16,10 +16,13 @@ while True:
         print ("Produto cadastrado com sucesso")
 
     elif opcao == "2":
-        print ("========== Produtos Cadastrados ========")
-
-        for produto in produtos:
-            print(produto)
+        if len(produtos) == 0:
+            print("Estoque zerado")
+        else:
+            print("========== Produtos Cadastrados ========")
+        
+            for produto in produtos:
+                print(produto)
 
     elif opcao == "3":
         print ("Remover produto")
@@ -29,3 +32,4 @@ while True:
         break
     else:
         print("opção inválida")
+
