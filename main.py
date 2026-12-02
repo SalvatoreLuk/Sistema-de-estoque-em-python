@@ -12,8 +12,17 @@ while True:
 
     if opcao == "1":
         nome = input ("Digite o nome do produto:")
-        produtos.append(nome)
-        print ("Produto cadastrado com sucesso")
+        preco = float(input("Preço do produto: "))
+        quantidade = int(input("Quantidade: "))
+
+        produto = {
+            "nome": nome,
+            "preço": preco,
+            "quantidade": quantidade
+        }
+        
+        produtos.append(produto)
+        print ("Produto cadastrado com sucesso!")
 
     elif opcao == "2":
         if len(produtos) == 0:
@@ -22,16 +31,21 @@ while True:
             print("========== Produtos Cadastrados ========")
         
             for produto in produtos:
-                print(produto)
-
+                print(f"Nome: {produto['nome']}")
+                print(f"Preço: R${produto['preço']:.2f}")
+                print(f"Quantidade: {produto['quantidade']}")
+                print("--------------------------------------")
     elif opcao == "3":
-        produto = input ("nome do produto: ")
+        nome = input ("nome do produto: ")
 
-        if produto in produtos:
-            produtos.remove(produto)
-            print("produto removido com sucesso")
+        for produto in produtos:
+            if produto["nome"] == nome:
+                produtos.remove(produto)
+                print("produto removido com sucesso: ", produto)
+                break   
         else:
          print ("produto não encontrado")
+         
         
     elif opcao == "4":
         print ("Encerrando sistema...")
