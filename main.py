@@ -1,3 +1,5 @@
+produtos = []
+
 while True:
 
     print("================ Sistema de Estoque =============")
@@ -9,7 +11,9 @@ while True:
     opcao = input ("Escolha uma opção: ")
 
     if opcao == "1":
-        print ("Cadastrar produto")
+        nome = input ("Digite o nome do produto:")
+        produtos.append(nome)
+        print ("Produto cadastrado com sucesso")
 
     elif opcao == "2":
         print ("Listar produtos")
