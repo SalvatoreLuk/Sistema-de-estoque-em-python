@@ -1,22 +1,24 @@
-print("================Sistema de Estoque=============")
-print("1 - Cadastrar produto")
-print("2 - Listar produtos")
-print("3 - Remover o produto")
-print("4 - Sair")
+while True:
 
-opcao = input ("Escolha uma opção: ")
+    print("================ Sistema de Estoque =============")
+    print("1 - Cadastrar produto")
+    print("2 - Listar produtos")
+    print("3 - Remover o produto")
+    print("4 - Sair")
 
-if opcao == "1":
-    print ("Cadastrar produto")
+    opcao = input ("Escolha uma opção: ")
 
-elif opcao == "2":
-    print ("Listar produtos")
+    if opcao == "1":
+        print ("Cadastrar produto")
 
-elif opcao == "3":
-    print ("Remover produto")
+    elif opcao == "2":
+        print ("Listar produtos")
 
-elif opcao == "4":
-    print ("Encerrando sistema...")
+    elif opcao == "3":
+        print ("Remover produto")
 
-else:
-    print("opção inválida")
+    elif opcao == "4":
+        print ("Encerrando sistema...")
+        break
+    else:
+        print("opção inválida")
