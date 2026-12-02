@@ -5,3 +5,18 @@ print("3 - Remover o produto")
 print("4 - Sair")
 
 opcao = input ("Escolha uma opção: ")
+
+if opcao == "1":
+    print ("Cadastrar produto")
+
+elif opcao == "2":
+    print ("Listar produtos")
+
+elif opcao == "3":
+    print ("Remover produto")
+
+elif opcao == "4":
+    print ("Encerrando sistema...")
+
+else:
+    print("opção inválida")
