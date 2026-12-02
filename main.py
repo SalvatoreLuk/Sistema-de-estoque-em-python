@@ -18,8 +18,8 @@ while True:
     elif opcao == "2":
         print ("========== Produtos Cadastrados ========")
 
-        for produtos in produtos:
-            print(produtos)
+        for produto in produtos:
+            print(produto)
 
     elif opcao == "3":
         print ("Remover produto")
